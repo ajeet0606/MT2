@@ -1,0 +1,79 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    border-top: 2px solid crimson;
+}
+
+h1 {
+    font-family: Georgia;
+    font-weight: normal;
+}
+
+.in {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #555;
+}
+
+hr {
+    width: 80px;
+    border: 1px solid dodgerblue;
+    margin-bottom: 40px;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 220px;
+    padding: 15px;
+    border-radius: 10px;
+    background: linear-gradient(#eef5fd 75px, #fde5c6 75px);
+    box-shadow: 0 2px 10px lightgray;
+}
+
+img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 4px solid white;
+    object-fit: cover;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.social a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    color: white;
+}
+
+.fb { background-color: #3b5998; }
+.tw { background-color: #1da1f2; }
+.ig { background-color: #e1306c; }
+
+.btn {
+    margin-top: auto;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 6px 20px;
+    border-radius: 20px;
+}
